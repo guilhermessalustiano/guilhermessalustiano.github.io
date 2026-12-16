@@ -8,7 +8,7 @@ function LanguageSwitcher() {
     <div
       role="group"
       aria-label={t.language.label}
-      className="flex rounded-full border border-neutral-200 p-0.5 text-xs font-medium dark:border-neutral-800"
+      className="flex rounded-full border border-zinc-200 p-0.5 font-mono text-xs font-medium dark:border-zinc-800"
     >
       {languages.map((lang) => {
         const active = lang === language
@@ -18,10 +18,10 @@ function LanguageSwitcher() {
             type="button"
             onClick={() => setLanguage(lang)}
             aria-pressed={active}
-            className={`cursor-pointer rounded-full px-2.5 py-1 uppercase transition-colors ${
+            className={`cursor-pointer rounded-full px-2.5 py-1 lowercase transition-colors ${
               active
-                ? 'bg-accent text-white'
-                : 'text-neutral-500 hover:text-accent dark:text-neutral-400'
+                ? 'bg-accent text-on-accent'
+                : 'text-zinc-500 hover:text-accent dark:text-zinc-400'
             }`}
           >
             {lang}

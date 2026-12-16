@@ -24,8 +24,8 @@ export const translations = {
       label: 'Idioma',
     },
     hero: {
-      greeting: 'Olá, eu sou',
       name: 'Guilherme Salustiano',
+      role: 'full-stack · linux · self-hosting',
       description:
         'Desenvolvo aplicações Full-stack com foco no ambiente web, de modo a resolver problemas ou digitalizar processos. Também trabalho com ambientes Linux, onde desenvolvo e hospedo minhas soluções.',
       projects: 'Ver projetos',
@@ -33,6 +33,7 @@ export const translations = {
       photoAlt: 'Foto de Guilherme',
     },
     about: {
+      kicker: 'sobre',
       title: 'Sobre mim',
       paragraphs: [
         'Sou desenvolvedor Full-stack e gosto de transformar problemas reais em aplicações web simples de usar. Trabalho do front-end ao back-end, cuidando da interface, das regras de negócio e do banco de dados.',
@@ -73,10 +74,12 @@ export const translations = {
       ],
     },
     projects: {
+      kicker: 'projetos',
       title: 'Projetos',
       subtitle: 'Alguns dos projetos que desenvolvi. O código de todos está disponível no GitHub.',
+      path: '~/projetos/',
       stackLabel: 'Tecnologias utilizadas',
-      repo: 'Ver repositório',
+      repo: 'repositório',
       viewAll: 'Ver todos os projetos no GitHub',
       items: {
         kolo: {
@@ -97,6 +100,7 @@ export const translations = {
       },
     },
     footer: {
+      kicker: 'contato',
       name: 'Guilherme Salustiano',
       role: 'Desenvolvedor Full-stack | Administrador',
       cta: 'Vamos conversar?',
@@ -125,8 +129,8 @@ export const translations = {
       label: 'Language',
     },
     hero: {
-      greeting: "Hi, I'm",
       name: 'Guilherme Salustiano',
+      role: 'full-stack · linux · self-hosting',
       description:
         "I develop Full-stack applications focused on the web environment, with the goal of solving problems or digitizing processes. I also work with Linux environments, where I develop and host my solutions.",
       projects: 'View projects',
@@ -134,6 +138,7 @@ export const translations = {
       photoAlt: 'Photo of Guilherme',
     },
     about: {
+      kicker: 'about',
       title: 'About me',
       paragraphs: [
         "I'm a Full-stack developer who enjoys turning real-world problems into easy-to-use web applications. I work from front-end to back-end, taking care of the interface, the business rules and the database.",
@@ -174,10 +179,12 @@ export const translations = {
       ],
     },
     projects: {
+      kicker: 'projects',
       title: 'Projects',
       subtitle: "Some of the projects I've built. All of the source code is available on GitHub.",
+      path: '~/projects/',
       stackLabel: 'Technologies used',
-      repo: 'View repository',
+      repo: 'repository',
       viewAll: 'View all projects on GitHub',
       items: {
         kolo: {
@@ -198,6 +205,7 @@ export const translations = {
       },
     },
     footer: {
+      kicker: 'contact',
       name: 'Guilherme Salustiano',
       role: 'Full-stack Developer | Administrator',
       cta: "Let's talk?",

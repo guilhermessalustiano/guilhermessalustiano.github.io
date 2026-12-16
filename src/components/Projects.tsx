@@ -1,7 +1,7 @@
 import { useLanguage } from '../i18n/useLanguage.ts'
 import { projects, type ProjectKey } from '../config/projects.ts'
 import { social } from '../config/social.ts'
-import { GitHubIcon } from './icons.tsx'
+import SectionHeading from './SectionHeading.tsx'
 
 const keys = Object.keys(projects) as ProjectKey[]
 
@@ -12,15 +12,14 @@ function Projects() {
     <section
       id="projetos"
       aria-labelledby="projetos-titulo"
-      className="border-t border-neutral-200 page-x py-24 dark:border-neutral-800"
+      className="border-t border-zinc-200 page-x py-24 dark:border-zinc-800"
     >
-      <h2
+      <SectionHeading
         id="projetos-titulo"
-        className="text-3xl font-bold tracking-tight sm:text-4xl"
-      >
-        {t.projects.title}
-      </h2>
-      <p className="mt-4 max-w-2xl text-lg text-neutral-600 dark:text-neutral-400">
+        kicker={t.projects.kicker}
+        title={t.projects.title}
+      />
+      <p className="mt-4 max-w-2xl text-lg text-zinc-600 dark:text-zinc-400">
         {t.projects.subtitle}
       </p>
 
@@ -32,37 +31,34 @@ function Projects() {
           return (
             <li
               key={key}
-              className="flex flex-col rounded-2xl border border-neutral-200 p-6 transition-colors hover:border-accent/40 dark:border-neutral-800 dark:hover:border-accent/50"
+              className="flex flex-col rounded-lg border border-zinc-200 p-6 transition-colors hover:border-accent dark:border-zinc-800 dark:hover:border-accent"
             >
-              <h3 className="text-xl font-semibold">{title}</h3>
-              <p className="mt-3 flex-1 text-neutral-600 dark:text-neutral-400">
+              <p aria-hidden="true" className="font-mono text-xs text-zinc-500 dark:text-zinc-400">
+                {t.projects.path}
+                {key}
+              </p>
+              <h3 className="mt-1 text-xl font-semibold">{title}</h3>
+              <p className="mt-3 flex-1 text-zinc-600 dark:text-zinc-400">
                 {description}
               </p>
 
-              {/* Stack */}
-              <ul
-                aria-label={t.projects.stackLabel}
-                className="mt-5 flex flex-wrap gap-2"
-              >
-                {stack.map((tech) => (
-                  <li
-                    key={tech}
-                    className="rounded-full bg-accent/10 px-3 py-1 text-sm text-accent dark:bg-accent/15 dark:text-blue-300"
-                  >
-                    {tech}
-                  </li>
-                ))}
-              </ul>
+              {/* Stack em uma linha de texto */}
+              <p className="mt-5 font-mono text-sm text-zinc-600 dark:text-zinc-400">
+                <span className="sr-only">{t.projects.stackLabel}: </span>
+                <span aria-hidden="true" className="text-accent">
+                  stack:{' '}
+                </span>
+                {stack.join(' · ')}
+              </p>
 
               <a
                 href={repo}
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label={`${t.projects.repo}: ${title}`}
-                className="mt-6 inline-flex items-center gap-2 self-start text-sm font-medium text-neutral-700 hover:text-accent dark:text-neutral-300 dark:hover:text-blue-300"
+                className="mt-6 self-start font-mono text-sm font-medium text-accent hover:underline"
               >
-                <GitHubIcon className="size-4" />
-                {t.projects.repo}
+                → {t.projects.repo}
               </a>
             </li>
           )
@@ -73,9 +69,9 @@ function Projects() {
         href={social.github}
         target="_blank"
         rel="noopener noreferrer"
-        className="mt-10 inline-flex items-center gap-2 font-medium text-accent hover:underline dark:text-blue-300"
+        className="mt-10 inline-flex items-center gap-2 font-mono text-sm font-medium text-accent hover:underline"
       >
-        {t.projects.viewAll} →
+        → {t.projects.viewAll}
       </a>
     </section>
   )

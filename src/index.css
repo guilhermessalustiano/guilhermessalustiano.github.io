@@ -3,10 +3,28 @@
 /* Modo escuro controlado pela classe .dark no <html> (padrão: escuro) */
 @custom-variant dark (&:where(.dark, .dark *));
 
+/* Tokens da identidade: trocar de conceito visual = mexer principalmente aqui */
 @theme {
-  --color-accent: #2563eb;
+  /* Acento: teal-700 no claro (contraste AA sobre branco), teal-400 no escuro */
+  --color-accent: #0f766e;
+  /* Cor do texto sobre fundo de acento */
+  --color-on-accent: #ffffff;
 
-  --font-sans: 'Noto Sans', Arial, sans-serif;
+  --font-sans: 'IBM Plex Sans', Arial, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+
+  --animate-blink: blink 1s steps(1) infinite;
+
+  @keyframes blink {
+    50% {
+      opacity: 0;
+    }
+  }
+}
+
+.dark {
+  --color-accent: #2dd4bf;
+  --color-on-accent: #09090b;
 }
 
 @utility page-x {
@@ -26,7 +44,7 @@
   }
 
   body {
-    @apply bg-white text-neutral-900 antialiased dark:bg-neutral-950 dark:text-neutral-100;
+    @apply bg-white text-zinc-900 antialiased dark:bg-zinc-950 dark:text-zinc-100;
   }
 
   #root {

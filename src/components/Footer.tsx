@@ -2,6 +2,7 @@ import { useEffect, useState, type ReactNode } from 'react'
 import { useLanguage } from '../i18n/useLanguage.ts'
 import { social } from '../config/social.ts'
 import { EmailIcon, GitHubIcon, LinkedInIcon } from './icons.tsx'
+import SectionHeading from './SectionHeading.tsx'
 
 const year = new Date().getFullYear()
 
@@ -22,7 +23,7 @@ function SocialLink({
       aria-label={label}
       title={label}
       {...(external && { target: '_blank', rel: 'noopener noreferrer' })}
-      className="grid size-10 place-items-center rounded-full text-neutral-600 transition-colors hover:bg-neutral-100 hover:text-accent focus-visible:text-accent dark:text-neutral-400 dark:hover:bg-neutral-800"
+      className="grid size-10 place-items-center rounded-full text-zinc-600 transition-colors hover:bg-zinc-100 hover:text-accent focus-visible:text-accent dark:text-zinc-400 dark:hover:bg-zinc-800"
     >
       {icon}
     </a>
@@ -53,7 +54,7 @@ function CopyEmailButton() {
     <button
       type="button"
       onClick={handleClick}
-      className="cursor-pointer rounded-full border border-neutral-300 px-3 py-1 text-xs font-medium text-neutral-600 transition-colors hover:border-accent hover:text-accent dark:border-neutral-700 dark:text-neutral-300"
+      className="cursor-pointer rounded-md border border-zinc-300 px-3 py-1 font-mono text-xs font-medium text-zinc-600 transition-colors hover:border-accent hover:text-accent dark:border-zinc-700 dark:text-zinc-300"
     >
       {/* Anunciado por leitores de tela quando muda para "copiado" */}
       <span aria-live="polite">{copied ? t.footer.copied : t.footer.copyEmail}</span>
@@ -68,20 +69,17 @@ function Footer() {
     <footer
       id="contato"
       aria-labelledby="contato-titulo"
-      className="flex flex-col items-center gap-4 border-t border-neutral-200 py-16 text-center text-sm text-neutral-600 page-x dark:border-neutral-800 dark:text-neutral-400"
+      className="flex flex-col items-center gap-4 border-t border-zinc-200 py-16 text-center text-sm text-zinc-600 page-x dark:border-zinc-800 dark:text-zinc-400"
     >
-      <h2
-        id="contato-titulo"
-        className="text-3xl font-bold tracking-tight text-neutral-900 sm:text-4xl dark:text-neutral-100"
-      >
-        {t.footer.cta}
-      </h2>
+      <div className="text-zinc-900 dark:text-zinc-100">
+        <SectionHeading id="contato-titulo" kicker={t.footer.kicker} title={t.footer.cta} />
+      </div>
       <p className="max-w-xl text-base">{t.footer.ctaText}</p>
 
       <div className="flex flex-wrap items-center justify-center gap-3">
         <a
           href={`mailto:${social.email}`}
-          className="text-base font-medium text-neutral-900 hover:text-accent dark:text-neutral-100"
+          className="font-mono text-base font-medium text-zinc-900 hover:text-accent dark:text-zinc-100"
         >
           {social.email}
         </a>
@@ -106,7 +104,7 @@ function Footer() {
       </ul>
 
       <div className="mt-6">
-        <p className="font-semibold text-neutral-900 dark:text-neutral-100">{t.footer.name}</p>
+        <p className="font-semibold text-zinc-900 dark:text-zinc-100">{t.footer.name}</p>
         <p>{t.footer.role}</p>
         <p className="mt-2">
           © {year} {t.footer.name}. {t.footer.rights}

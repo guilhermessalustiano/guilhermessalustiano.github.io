@@ -11,10 +11,10 @@ function Header() {
   const menuLabel = menuOpen ? t.nav.closeMenu : t.nav.openMenu
 
   return (
-    <header className="sticky top-0 z-50 border-b border-neutral-200 bg-white/80 page-x backdrop-blur-md dark:border-neutral-800 dark:bg-neutral-950/80">
+    <header className="sticky top-0 z-50 border-b border-zinc-200 bg-white/80 page-x backdrop-blur-md dark:border-zinc-800 dark:bg-zinc-950/80">
       <div className="flex items-center justify-between gap-4 py-4">
-        <a href="/" className="text-xl font-bold">
-          Guilherme Salustiano
+        <a href="/" aria-label={t.hero.name} className="font-mono text-lg font-semibold">
+          <span className="text-accent">~/</span>guilherme
         </a>
 
         {/* Nav horizontal: só a partir de telas médias */}
@@ -31,7 +31,7 @@ function Header() {
             title={menuLabel}
             aria-expanded={menuOpen}
             aria-controls="menu-mobile"
-            className="grid size-9 cursor-pointer place-items-center rounded-full text-neutral-500 transition-colors hover:bg-neutral-100 hover:text-accent md:hidden dark:text-neutral-400 dark:hover:bg-neutral-800"
+            className="grid size-9 cursor-pointer place-items-center rounded-full text-zinc-500 transition-colors hover:bg-zinc-100 hover:text-accent md:hidden dark:text-zinc-400 dark:hover:bg-zinc-800"
           >
             {menuOpen ? <CloseIcon /> : <MenuIcon />}
           </button>
@@ -44,7 +44,7 @@ function Header() {
           id="menu-mobile"
           vertical
           onNavigate={() => setMenuOpen(false)}
-          className="border-t border-neutral-200 pb-2 md:hidden dark:border-neutral-800"
+          className="border-t border-zinc-200 pb-2 md:hidden dark:border-zinc-800"
         />
       )}
     </header>
