@@ -1,0 +1,35 @@
+@import 'tailwindcss';
+
+/* Modo escuro controlado pela classe .dark no <html> (padrão: escuro) */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-accent: #2563eb;
+
+  --font-sans: 'Noto Sans', Arial, sans-serif;
+}
+
+@utility page-x {
+  @apply px-6 md:px-16 lg:px-24 xl:px-64;
+}
+
+@layer base {
+  html {
+    color-scheme: light;
+    /* Rolagem suave e espaço para o header fixo ao pular para uma seção (#projetos etc.) */
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+  }
+
+  html.dark {
+    color-scheme: dark;
+  }
+
+  body {
+    @apply bg-white text-neutral-900 antialiased dark:bg-neutral-950 dark:text-neutral-100;
+  }
+
+  #root {
+    @apply flex min-h-svh flex-col;
+  }
+}

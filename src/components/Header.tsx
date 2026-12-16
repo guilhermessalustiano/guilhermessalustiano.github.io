@@ -1,0 +1,54 @@
+import { useState } from 'react'
+import Nav from './Nav.tsx'
+import ThemeToggle from './ThemeToggle.tsx'
+import LanguageSwitcher from './LanguageSwitcher.tsx'
+import { CloseIcon, MenuIcon } from './icons.tsx'
+import { useLanguage } from '../i18n/useLanguage.ts'
+
+function Header() {
+  const { t } = useLanguage()
+  const [menuOpen, setMenuOpen] = useState(false)
+  const menuLabel = menuOpen ? t.nav.closeMenu : t.nav.openMenu
+
+  return (
+    <header className="sticky top-0 z-50 border-b border-neutral-200 bg-white/80 page-x backdrop-blur-md dark:border-neutral-800 dark:bg-neutral-950/80">
+      <div className="flex items-center justify-between gap-4 py-4">
+        <a href="/" className="text-xl font-bold">
+          Guilherme Salustiano
+        </a>
+
+        {/* Nav horizontal: só a partir de telas médias */}
+        <Nav className="hidden md:block" />
+
+        <div className="flex items-center gap-2">
+          <LanguageSwitcher />
+          <ThemeToggle />
+          {/* Botão do menu: só no celular */}
+          <button
+            type="button"
+            onClick={() => setMenuOpen((open) => !open)}
+            aria-label={menuLabel}
+            title={menuLabel}
+            aria-expanded={menuOpen}
+            aria-controls="menu-mobile"
+            className="grid size-9 cursor-pointer place-items-center rounded-full text-neutral-500 transition-colors hover:bg-neutral-100 hover:text-accent md:hidden dark:text-neutral-400 dark:hover:bg-neutral-800"
+          >
+            {menuOpen ? <CloseIcon /> : <MenuIcon />}
+          </button>
+        </div>
+      </div>
+
+      {/* Nav vertical: só no celular, quando o menu está aberto */}
+      {menuOpen && (
+        <Nav
+          id="menu-mobile"
+          vertical
+          onNavigate={() => setMenuOpen(false)}
+          className="border-t border-neutral-200 pb-2 md:hidden dark:border-neutral-800"
+        />
+      )}
+    </header>
+  )
+}
+
+export default Header
