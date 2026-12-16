@@ -15,7 +15,7 @@ function Faq() {
         {t.about.faq.map(({ question, answer }) => (
           <details
             key={question}
-            className="group rounded-lg border border-zinc-200 transition-colors open:border-accent dark:border-zinc-800 dark:open:border-accent"
+            className="group rounded-lg border border-zinc-300 bg-zinc-100/70 transition-colors open:border-accent dark:border-zinc-800 dark:bg-zinc-900 dark:open:border-accent"
           >
             <summary className="flex cursor-pointer list-none items-center justify-between gap-4 rounded-lg px-5 py-4 font-semibold select-none hover:text-accent focus-visible:outline-2 focus-visible:outline-accent [&::-webkit-details-marker]:hidden">
               {question}

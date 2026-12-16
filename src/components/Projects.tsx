@@ -31,7 +31,7 @@ function Projects() {
           return (
             <li
               key={key}
-              className="flex flex-col rounded-lg border border-zinc-200 p-6 transition-colors hover:border-accent dark:border-zinc-800 dark:hover:border-accent"
+              className="flex flex-col rounded-lg border border-zinc-300 bg-zinc-100/70 p-6 transition-colors hover:border-accent dark:border-zinc-800 dark:bg-zinc-900 dark:hover:border-accent"
             >
               <p aria-hidden="true" className="font-mono text-xs text-zinc-500 dark:text-zinc-400">
                 {t.projects.path}

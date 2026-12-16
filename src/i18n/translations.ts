@@ -102,7 +102,7 @@ export const translations = {
     footer: {
       kicker: 'contato',
       name: 'Guilherme Salustiano',
-      role: 'Desenvolvedor Full-stack | Administrador',
+      role: 'Desenvolvedor Full-stack | Administrador de Sistemas e Ambientes Linux',
       cta: 'Vamos conversar?',
       ctaText: 'Tem um projeto, uma vaga ou uma ideia? Me mande um e-mail ou me chame nas redes.',
       copyEmail: 'Copiar e-mail',
@@ -207,7 +207,7 @@ export const translations = {
     footer: {
       kicker: 'contact',
       name: 'Guilherme Salustiano',
-      role: 'Full-stack Developer | Administrator',
+      role: 'Full-stack Developer | Linux Systems & Environments Administrator',
       cta: "Let's talk?",
       ctaText: 'Got a project, a job opening or an idea? Send me an email or reach me on social media.',
       copyEmail: 'Copy email',

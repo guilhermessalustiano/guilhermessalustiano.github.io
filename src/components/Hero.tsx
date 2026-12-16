@@ -7,7 +7,7 @@ const buttonBase =
 
 const primaryButton = `${buttonBase} bg-accent text-on-accent hover:bg-accent/85`
 
-const secondaryButton = `${buttonBase} border border-zinc-300 text-zinc-700 hover:border-accent hover:text-accent dark:border-zinc-700 dark:text-zinc-200`
+const secondaryButton = `${buttonBase} border border-zinc-300 bg-zinc-100 text-zinc-700 hover:border-accent hover:text-accent dark:border-zinc-700 dark:bg-zinc-900 dark:text-zinc-200`
 
 function Hero() {
   const { t } = useLanguage()
@@ -55,14 +55,8 @@ function Hero() {
         </div>
       </div>
 
-      {/* Foto numa "janela": à direita no computador, acima do texto no celular */}
-      <figure className="order-first w-52 overflow-hidden rounded-lg border border-zinc-200 bg-zinc-50 sm:w-60 md:order-none md:w-64 lg:w-80 dark:border-zinc-800 dark:bg-zinc-900">
-        <figcaption
-          aria-hidden="true"
-          className="border-b border-zinc-200 px-3 py-1.5 font-mono text-xs text-zinc-500 dark:border-zinc-800 dark:text-zinc-400"
-        >
-          foto_perfil.jpeg
-        </figcaption>
+      {/* Foto: à direita no computador, acima do texto no celular */}
+      <figure className="order-first w-52 overflow-hidden rounded-lg border border-zinc-300 bg-zinc-100 sm:w-60 md:order-none md:w-64 lg:w-80 dark:border-zinc-800 dark:bg-zinc-900">
         <img
           src="/images/foto_perfil.jpeg"
           alt={t.hero.photoAlt}
