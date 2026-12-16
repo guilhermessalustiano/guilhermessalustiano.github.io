@@ -1,7 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <!-- Favicon estilo terminal: iniciais "gs" com cursor em bloco -->
+  <!-- Favicon estilo terminal: iniciais "gs" -->
   <rect width="64" height="64" rx="12" fill="#09090b"/>
   <rect x="1.5" y="1.5" width="61" height="61" rx="10.5" fill="none" stroke="#3f3f46" stroke-width="3"/>
-  <text x="8" y="43" fill="#2dd4bf" font-family="'IBM Plex Mono', ui-monospace, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="31" font-weight="700">gs</text>
-  <rect x="47" y="20" width="9" height="25" fill="#2dd4bf"/>
+  <text x="32" y="43" text-anchor="middle" fill="#2dd4bf" font-family="'IBM Plex Mono', ui-monospace, Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="31" font-weight="700">gs</text>
 </svg>
