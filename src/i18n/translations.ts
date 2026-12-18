@@ -36,9 +36,9 @@ export const translations = {
       kicker: 'sobre',
       title: 'Sobre mim',
       paragraphs: [
-        'Sou desenvolvedor Full-stack e gosto de transformar problemas reais em aplicações web simples de usar. Trabalho do front-end ao back-end, cuidando da interface, das regras de negócio e do banco de dados.',
-        'Também tenho afinidade com ambientes Linux: configuro servidores, automatizo tarefas e hospedo minhas próprias soluções, o que me dá uma visão completa do ciclo de vida de uma aplicação.',
-        'Estou sempre estudando novas tecnologias e boas práticas para entregar código limpo, acessível e fácil de manter.',
+        'Sou desenvolvedor Full-stack e administrador de servidores e ambientes Linux, formado em Ciência da Computação pela UNIP Campinas e Técnico em Desenvolvimento de Sistemas integrado ao Ensino Médio pela ETEC Bento Quirino.',
+        'Trabalho no desenvolvimento e na manutenção de sistemas de ponta a ponta: do front-end, passando pela construção do back-end e pela modelagem do banco de dados, até a hospedagem e a disponibilidade da aplicação.',
+        'Estou sempre estudando novas tecnologias e aprimorando métodos já utilizados, com o objetivo de entregar sistemas com código legível e fácil de manter.',
       ],
       skillsTitle: 'Stacks e habilidades',
       groups: {
@@ -52,24 +52,34 @@ export const translations = {
       faqTitle: 'Perguntas frequentes',
       faq: [
         {
-          question: 'Você está disponível para novos projetos?',
+          question: 'Você está buscando novas oportunidades?',
           answer:
-            'Sim! Estou aberto a projetos freelance, parcerias e oportunidades de trabalho. Entre em contato contando um pouco sobre a sua ideia.',
+            'Sim, com disponibilidade para início imediato. Prefiro vagas híbridas ou presenciais em Campinas e região, com vínculo CLT, mas também estou aberto a oportunidades remotas e PJ. Propostas para São Paulo podem ser avaliadas conforme as condições oferecidas, e também aceito projetos freelance pontuais.',
         },
         {
-          question: 'Quais tipos de projeto você desenvolve?',
+          question: 'Por que você escolheu desenvolvimento e infraestrutura?',
           answer:
-            'Principalmente aplicações web Full-stack: sistemas internos, painéis administrativos, sites institucionais e ferramentas que digitalizam processos.',
+            'Tudo começou na ETEC, onde fiz o técnico em Desenvolvimento de Sistemas para iniciar minha formação profissional antes da graduação. Escolhi Ciência da Computação para aprofundar a base teórica e entender os métodos e processos envolvidos na construção de sistemas, muitos deles além das linhas de código. A infraestrutura veio no estágio, onde meu supervisor me apresentou a esse mundo e descobri que gosto de gerenciar processos e garantir que serviços e sistemas fiquem no ar.',
         },
         {
-          question: 'Você também cuida da hospedagem e do deploy?',
+          question: 'Qual é a sua stack principal hoje?',
           answer:
-            'Sim. Configuro servidores Linux, faço o deploy da aplicação e deixo tudo pronto para rodar em produção, incluindo domínio e certificado HTTPS.',
+            'No front-end, trabalho com TypeScript, React, Next.js e Tailwind CSS; no back-end, com Node.js, Prisma ORM e PostgreSQL. Durante o estágio, também trabalhei bastante com PHP e WordPress.',
         },
         {
-          question: 'Como posso entrar em contato?',
+          question: 'Você tem experiência profissional na área?',
           answer:
-            'Você pode me enviar um e-mail ou falar comigo pelas redes sociais listadas na seção de contato, no fim da página.',
+            'Sim. Fiz estágio de TI na Unicamp por 2 anos, atuando em várias frentes: redes e servidores, desenvolvimento e manutenção de sites WordPress e suporte aos usuários. O principal projeto desse período foi a intranet, que desenvolvi. Fora do estágio, desenvolvi o SCACE e o Kolô, meu TCC, ambos voltados a resolver problemas reais.',
+        },
+        {
+          question: 'Por que você hospeda as próprias aplicações e como é a sua infraestrutura?',
+          answer:
+            'Hospedar minhas aplicações me ajuda a entender o que é preciso para mantê-las no ar, além de dar mais controle e privacidade sobre os dados. No estágio, mantinha os serviços em VMs em servidores Linux locais, com Nginx, backups automatizados via shell script e SSH e monitoramento com Zabbix. O Docker e o Caddy entraram no Kolô, e hoje estou migrando projetos que rodam em VMs locais, como o SCACE, para uma VPS na Oracle Cloud com Caddy. Este portfólio fica no GitHub Pages.',
+        },
+        {
+          question: 'O que você busca para o seu futuro profissional?',
+          answer:
+            'Meu foco principal é seguir evoluindo no desenvolvimento Full-stack, de preferência em um ambiente com processos maduros e próximo da infraestrutura. Também tenho interesse em DevOps e, dependendo da vaga, na área de dados, que estudei em um curso de Python da Data Science Academy. Hoje coloco isso em prática no SCACE, que segue recebendo novas funcionalidades, incluindo análise de dados, e será publicado na minha VPS.',
         },
       ],
     },
@@ -132,7 +142,7 @@ export const translations = {
       name: 'Guilherme Salustiano',
       role: 'full-stack · linux · self-hosting',
       description:
-        "I develop Full-stack applications focused on the web environment, with the goal of solving problems or digitizing processes. I also work with Linux environments, where I develop and host my solutions.",
+        'I develop Full-stack applications focused on the web environment, with the goal of solving problems or digitizing processes. I also work with Linux environments, where I develop and host my solutions.',
       projects: 'View projects',
       contact: 'Get in touch',
       photoAlt: 'Photo of Guilherme',
@@ -141,9 +151,9 @@ export const translations = {
       kicker: 'about',
       title: 'About me',
       paragraphs: [
-        "I'm a Full-stack developer who enjoys turning real-world problems into easy-to-use web applications. I work from front-end to back-end, taking care of the interface, the business rules and the database.",
-        'I also have a strong affinity for Linux environments: I set up servers, automate tasks and host my own solutions, which gives me a complete view of an application\'s lifecycle.',
-        "I'm always learning new technologies and best practices to deliver clean, accessible and maintainable code.",
+        "I'm a Full-stack developer and Linux server and environment administrator. I hold a bachelor's degree in Computer Science from UNIP Campinas and a technical diploma in Systems Development, earned alongside high school, from ETEC Bento Quirino.",
+        'I develop and maintain systems end to end: from the front-end, through building the back-end and modeling the database, all the way to hosting the application and keeping it available.',
+        "I'm always learning new technologies and refining the methods I already use, so I can deliver systems with readable, maintainable code.",
       ],
       skillsTitle: 'Stacks and skills',
       groups: {
@@ -157,24 +167,34 @@ export const translations = {
       faqTitle: 'Frequently asked questions',
       faq: [
         {
-          question: 'Are you available for new projects?',
+          question: 'Are you looking for new opportunities?',
           answer:
-            "Yes! I'm open to freelance projects, partnerships and job opportunities. Get in touch and tell me a bit about your idea.",
+            "Yes, and I'm available to start immediately. I prefer hybrid or on-site positions in the Campinas area under a CLT (full-time employment) contract, but I'm also open to remote and contractor (PJ) opportunities. Offers in São Paulo can be considered depending on the conditions, and I also take on occasional freelance projects.",
         },
         {
-          question: 'What kind of projects do you build?',
+          question: 'Why did you choose development and infrastructure?',
           answer:
-            'Mainly Full-stack web applications: internal systems, admin dashboards, institutional websites and tools that digitize processes.',
+            'It all started at ETEC, where I took the technical course in Systems Development to begin my professional training before college. I chose Computer Science to deepen the theoretical foundation and understand the methods and processes behind building systems, many of which go beyond the code itself. Infrastructure came during my internship, when my supervisor introduced me to that world and I found that I enjoy managing processes and keeping services and systems up and running.',
         },
         {
-          question: 'Do you also handle hosting and deployment?',
+          question: 'What is your main stack today?',
           answer:
-            'Yes. I set up Linux servers, deploy the application and get everything ready for production, including domain and HTTPS certificate.',
+            'On the front-end, I work with TypeScript, React, Next.js and Tailwind CSS; on the back-end, with Node.js, Prisma ORM and PostgreSQL. During my internship, I also worked extensively with PHP and WordPress.',
         },
         {
-          question: 'How can I get in touch?',
+          question: 'Do you have professional experience?',
           answer:
-            'You can send me an email or reach me through the social links in the contact section at the bottom of the page.',
+            'Yes. I spent 2 years as an IT intern at Unicamp, working on many fronts: networks and servers, building and maintaining WordPress sites, and user support. The main project of that period was the intranet, which I developed. Outside the internship, I built SCACE and Kolô, my capstone project, both aimed at solving real-world problems.',
+        },
+        {
+          question: 'Why do you host your own applications, and what does your infrastructure look like?',
+          answer:
+            "Hosting my own applications helps me understand what it takes to keep them running, and it gives me more control and privacy over the data. During my internship, I ran services on VMs on local Linux servers, with Nginx, automated backups via shell scripts and SSH, and monitoring with Zabbix. Docker and Caddy came in with Kolô, and I'm currently migrating projects that run on local VMs, such as SCACE, to an Oracle Cloud VPS with Caddy. This portfolio is hosted on GitHub Pages.",
+        },
+        {
+          question: 'What are you looking for in your professional future?',
+          answer:
+            "My main focus is to keep growing as a Full-stack developer, ideally in an environment with mature processes and close to infrastructure. I'm also interested in DevOps and, depending on the role, in data, which I studied in a Python course from Data Science Academy. I'm putting this into practice in SCACE, which keeps getting new features, including data analysis, and will be deployed to my VPS.",
         },
       ],
     },
