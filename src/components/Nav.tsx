@@ -24,7 +24,7 @@ function Nav({ id, className = '', vertical = false, onNavigate }: NavProps) {
             <a
               href={link.href}
               onClick={onNavigate}
-              className={`text-zinc-500 transition-colors hover:text-accent focus-visible:text-accent dark:text-zinc-400 ${
+              className={`text-zinc-600 transition-colors hover:text-accent focus-visible:text-accent dark:text-zinc-400 ${
                 vertical ? 'block py-3' : ''
               }`}
             >

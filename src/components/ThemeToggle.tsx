@@ -29,7 +29,7 @@ function ThemeToggle() {
       onClick={() => setTheme(isDark ? 'light' : 'dark')}
       aria-label={label}
       title={label}
-      className="grid size-9 cursor-pointer place-items-center rounded-full text-zinc-500 transition-colors hover:bg-zinc-100 hover:text-accent dark:text-zinc-400 dark:hover:bg-zinc-800"
+      className="grid size-9 cursor-pointer place-items-center rounded-full text-zinc-600 transition-colors hover:bg-zinc-200 hover:text-accent dark:text-zinc-400 dark:hover:bg-zinc-800"
     >
       {isDark ? (
         // Sol
